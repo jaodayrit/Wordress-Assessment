@@ -1,0 +1,31 @@
+:root {
+    /* 1. Brand Colors */
+    --primary-color: #007bff;    /* Bootstrap default, change to your brand */
+    --secondary-color: #6c757d;
+    --accent-color: #ffc107;
+    --dark-bg: #1a1a1a;
+    --light-bg: #f8f9fa;
+
+    /* 2. Typography */
+    --main-font: 'Inter', system-ui, -apple-system, sans-serif;
+    --heading-font: 'Playfair Display', serif;
+    --base-font-size: 16px;
+    
+    /* 3. Spacing & Borders */
+    --section-padding: 80px 0;
+    --border-radius-sm: 4px;
+    --border-radius-lg: 12px;
+    --transition-speed: 0.3s ease-in-out;
+
+    /* 4. Bootstrap Overrides (Optional) */
+    /* You can map your variables to Bootstrap's native variables */
+    --bs-primary: var(--primary-color);
+    --bs-body-font-family: var(--main-font);
+
+    /* 5. Website Color */
+    --dark-body: #141414;
+    --dark-card: #1A1A1A;
+    --border-color: #262626;
+    --text-white: #FFFFFF;
+    --accent-purple: #703BF7;
+}

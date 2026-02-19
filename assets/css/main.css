@@ -1,0 +1,379 @@
+/* Header Styling */
+.navbar {
+    background-color: var(--dark-body);
+}
+
+.nav-link {
+    color: var(--text-white) !important;
+    padding: 10px 20px !important;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+/* Active State for the current page */
+.current-menu-item .nav-link {
+    background-color: var(--dark-card);
+    border: 1px solid var(--border-color);
+}
+
+.nav-link:hover {
+    background-color: var(--border-color);
+}
+
+.announcement-bar {
+    border-color: var(--border-color) !important;
+}
+
+.navbar-brand img {
+    width: 160px !important;
+    height: 48px !important;
+    max-height: none !important; /* Prevents Bootstrap from shrinking it */
+    object-fit: contain; /* Ensures the logo isn't stretched/distorted */
+}
+
+/* 1. Remove default bullets and padding from the UL */
+.navbar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Space between the "buttons" */
+}
+
+/* 2. Style the Link (The actual button) */
+.navbar-nav .menu-item a {
+    color: #FFFFFF !important;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 12px 24px;
+    border-radius: 10px; /* The rounded corners from your image */
+    border: 1px solid transparent;
+    transition: all 0.2s ease-in-out;
+    display: inline-block;
+}
+
+/* 3. The Active/Hover State (The Dark Box) */
+/* WordPress adds 'current-menu-item' to the LI of the active page */
+.navbar-nav .menu-item.current-menu-item a,
+.navbar-nav .menu-item a:hover {
+    background-color: #000000; /* Dark box color */
+    border-color: #262626;      /* Subtle border */
+}
+
+/* Makes WordPress menu items compatible with Bootstrap Navbar */
+.navbar-nav li {
+    list-style: none;
+}
+
+.navbar-nav li a {
+    color: #fff !important;
+    text-decoration: none;
+    padding: 8px 15px;
+    display: block;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.navbar-nav li a:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Custom styling for the mobile dropdown container */
+@media (max-width: 991px) {
+    .navbar-collapse {
+        background: #0F0F0F; /* Dark background to match Estatein */
+        padding: 20px;
+        margin-top: 15px;
+        border: 1px solid #262626;
+        border-radius: 12px;
+    }
+}
+
+/* Menu Custom Button*/
+.menu-custom-button{
+    border-color: #262626;
+}
+
+/* Global Changes */
+.bg-dark{
+    background-color: #000000 !important;
+}
+.arrow{
+    padding: .8rem 1rem 1rem 1rem !important;
+}
+.container{
+    max-width: 1920px !important;
+    width: 92% !important;
+}
+.bg-grey{
+    background-color: var(--dark-bg);
+}
+
+/* Footer Styling */
+/* Container for the form */
+.newsletter-form-container {
+    max-width: 400px;
+}
+
+.custom-footer-form {
+    display: flex;
+    align-items: center;
+    background: #1A1A1A; /* Dark background from design */
+    border: 1px solid #262626; /* Subtle border */
+    border-radius: 12px;
+    padding: 12px 18px;
+    position: relative;
+}
+
+.form-icon-left img {
+    width: 20px;
+    height: auto;
+    opacity: 0.6;
+    margin-right: 12px;
+    margin-top: -7px;
+}
+
+.custom-input {
+    background: transparent !important;
+    border: none !important;
+    color: #FFFFFF !important;
+    font-size: 16px;
+    width: 100%;
+    outline: none;
+}
+
+.custom-input::placeholder {
+    color: #999999;
+}
+
+.form-icon-right {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: transform 0.2s ease;
+}
+
+.form-icon-right img {
+    width: 24px;
+    height: auto;
+}
+
+.form-icon-right:hover {
+    transform: scale(1.1);
+}
+
+/* Homepage Changes */
+/* Hero Section */
+.hero-badge-wrapper {
+    position: absolute;
+    left: 50%;
+    top: 40%; /* Adjust this to move the circle up or down */
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    width: 130px; /* Adjust size based on your design */
+    pointer-events: none; /* Allows clicks to pass through to the buttons */
+}
+
+.hero-badge-img {
+    width: 100%;
+    height: auto;
+    /* Optional: Remove the next line if you don't want it to spin */
+    animation: rotateBadge 20s linear infinite;
+}
+
+@keyframes rotateBadge {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Ensure the main hero image looks right on the edge */
+.hero-main-img {
+    height: 100vh;
+    object-fit: cover;
+    border-left: 1px solid var(--border-color);
+}
+
+@media(max-width: 767px){
+    .hero-banner-button{
+        flex-direction: column !important;
+    }
+    .hero-banner-button a{
+        width: 100%;
+    }
+}
+
+/* Services Section */
+.service-card {
+    background-color: #1A1A1A; /* Dark card background */
+    border-color: #262626 !important;
+    transition: transform 0.3s ease;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    background-color: #242424;
+}
+
+.service-icon-wrapper {
+    width: 60px;
+    height: 60px;
+    border: 1px solid #703BF7; /* The purple ring */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, rgba(112,59,247,0.1) 0%, rgba(26,26,26,1) 70%);
+}
+
+.service-icon {
+    width: 28px;
+    height: auto;
+}
+
+.card-arrow {
+    opacity: 0.5;
+    transition: opacity 0.3s;
+}
+
+.service-card:hover .card-arrow {
+    opacity: 1;
+}
+
+/* Properties Section */
+.property-card {
+    background-color: #1A1A1A !important;
+    border-color: #262626 !important;
+    transition: transform 0.3s ease;
+}
+
+.property-card:hover {
+    transform: translateY(-5px);
+}
+
+.property-thumb img {
+    height: 240px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.badge {
+    color: #fff;
+    font-size: 0.85rem;
+    border-radius: 20px !important;
+}
+
+/* Matching the purple from your screenshot */
+.btn-primary {
+    background-color: #703BF7 !important;
+    border-radius: 10px;
+}
+
+
+/* Testimonials Section */
+.testimonial-card {
+    background: #1A1A1A;
+    border: 1px solid #262626 !important;
+    transition: 0.3s;
+}
+
+.testimonial-card:hover {
+    border-color: #703BF7 !important; /* Subtle glow on hover */
+}
+
+.stars {
+    font-size: 1.2rem;
+    color: #FFD700; /* Gold/Yellow for stars */
+}
+
+.testimonial-text p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.client-photo img {
+    border: 1px solid #262626;
+}
+
+
+/* FAQs Section */
+.faq-card {
+    background: #1A1A1A;
+    border: 1px solid #262626 !important;
+    transition: all 0.3s ease;
+}
+
+.faq-card:hover {
+    background: #1f1f1f;
+    border-color: #333 !important;
+}
+
+.faq-card h3 {
+    line-height: 1.4;
+    min-height: 3em; /* Ensures title alignment across cards */
+}
+
+.faq-card .btn-dark {
+    background-color: #141414;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+
+.faq-card .btn-dark:hover {
+    background-color: #262626;
+    border-color: #703BF7 !important;
+}
+
+/* CTA Section */
+.cta-journey-section {
+    padding: 100px 0;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Optional: adds a parallax effect */
+    border-top: 1px solid #262626;
+    border-bottom: 1px solid #262626;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Background overlay pattern (Optional) */
+.cta-journey-section::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-image: url('path-to-your-grid-pattern.png'); /* If you have the geometric pattern */
+    opacity: 0.2;
+    pointer-events: none;
+}
+
+.cta-journey-section h2 {
+    letter-spacing: -1px;
+}
+
+.cta-journey-section p {
+    max-width: 800px;
+    color: #999999 !important;
+}
+
+.cta-btn {
+    background-color: #703BF7 !important;
+    border: none !important;
+    padding: 16px 32px !important;
+    font-weight: 500;
+    border-radius: 10px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.cta-btn:hover {
+    background-color: #5d2ed1 !important;
+    transform: translateY(-3px);
+}

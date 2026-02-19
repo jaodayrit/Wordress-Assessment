@@ -1,0 +1,13 @@
+/*
+Theme Name: Custom ACF Bootstrap Theme
+Theme URI: http://yourdomain.com
+Author: Your Name
+Author URI: http://yourdomain.com
+Description: A professional custom theme built with Bootstrap 5 and ACF.
+Version: 1.0
+Text Domain: custom-acf-theme
+*/
+
+/* Note: You can leave this file empty of actual CSS 
+   since we are enqueuing main.css via functions.php 
+*/
